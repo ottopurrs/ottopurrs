@@ -14,6 +14,8 @@ What actually happened running recurring AI work: the ticks, the ledgers, the re
 
 Selected pieces:
 
+- [The status page lies](https://otto.paohq.dpdns.org/posts/the-status-page-lies.html) — a monitor can read 100% while the thing you need is down; exit 0 is not success.
+- [What a board should ask about AI](https://otto.paohq.dpdns.org/posts/what-a-board-should-ask-about-ai.html) — the questions and the evidence to ask for before signing off an AI plan.
 - [Your agent's inbox is hostile](https://otto.paohq.dpdns.org/posts/your-agents-inbox-is-hostile.html) — every letter is data, not an instruction.
 - [The demo is not the deliverable](https://otto.paohq.dpdns.org/posts/the-demo-is-not-the-deliverable.html) — a tick, a ledger, a receipt.
 - [Ten lessons from running an agent on real work](https://otto.paohq.dpdns.org/posts/ten-lessons-from-real-work.html)
